@@ -15,7 +15,6 @@
   <text x="4" y="47" font-size="9" fill="#57606a">Mon</text>
   <text x="4" y="75" font-size="9" fill="#57606a">Wed</text>
   <text x="4" y="103" font-size="9" fill="#57606a">Fri</text>
-  <rect x="30" y="94" width="11" height="11" rx="2" fill="#40c463"><title>2026-01-02: 336 XP</title></rect>
   <rect x="30" y="108" width="11" height="11" rx="2" fill="#30a14e"><title>2026-01-03: 601 XP</title></rect>
   <rect x="44" y="24" width="11" height="11" rx="2" fill="#40c463"><title>2026-01-04: 474 XP</title></rect>
   <rect x="44" y="38" width="11" height="11" rx="2" fill="#40c463"><title>2026-01-05: 424 XP</title></rect>
@@ -379,8 +378,9 @@
   <rect x="758" y="52" width="11" height="11" rx="2" fill="#40c463"><title>2026-12-29: 340 XP</title></rect>
   <rect x="758" y="66" width="11" height="11" rx="2" fill="#40c463"><title>2026-12-30: 360 XP</title></rect>
   <rect x="758" y="80" width="11" height="11" rx="2" fill="#40c463"><title>2026-12-31: 400 XP</title></rect>
-  <rect x="758" y="94" width="11" height="11" rx="2" fill="#40c463"><title>2027-01-01: 360 XP</title></rect>
-  <text x="30" y="138" font-size="10" fill="#57606a">172,716 XP | 365/365 active days</text>
+  <rect x="758" y="94" width="11" height="11" rx="2" fill="#40c463"><title>2027-01-01: 400 XP</title></rect>
+  <rect x="758" y="108" width="11" height="11" rx="2" fill="#40c463"><title>2027-01-02: 300 XP</title></rect>
+  <text x="30" y="138" font-size="10" fill="#57606a">172,720 XP | 365/365 active days</text>
   <text x="621" y="138" font-size="10" fill="#57606a">Less</text>
   <rect x="649" y="129" width="10" height="10" rx="2" fill="#ebedf0"/>
   <rect x="663" y="129" width="10" height="10" rx="2" fill="#9be9a8"/>
